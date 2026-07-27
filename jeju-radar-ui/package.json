@@ -20,7 +20,7 @@
     "verify:public": "npm run verify:typecheck && npm run verify:procedures && npm run verify:motion && npm run verify:arrival-streams && npm run verify:scenario-presets && npm run verify:coverage && npm run verify:sid-geometry-audit && npm run verify:sid-derived-geometry && npm run verify:conventional-sid-authority-policy && npm run verify:secret-scan"
   },
   "dependencies": {
-    "react": "^19.2.7",
+    "react": "^19.2.8",
     "react-dom": "^19.2.7"
   },
   "devDependencies": {
